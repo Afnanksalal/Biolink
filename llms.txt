@@ -1,0 +1,10 @@
+# Afnan K Salal · links
+
+> Software developer by day, digital artist by night. This page lists the places to find Afnan K Salal online.
+
+- [Portfolio](https://www.afnanksalal.com/): what he's making, a little about him, and lilies drawn by his friend Lyra. Summary: https://www.afnanksalal.com/llms.txt
+- [Notes](https://blogs.afnanksalal.com/): longer write-ups on AI, embedded systems, robotics, and OS dev. Summary: https://blogs.afnanksalal.com/llms.txt
+- [GitHub](https://github.com/Afnanksalal)
+- [LinkedIn](https://www.linkedin.com/in/afnanksalal/)
+- [X](https://x.com/afnanksalal)
+- Email: hello@afnanksalal.com
